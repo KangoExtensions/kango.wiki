@@ -1,9 +1,9 @@
-### Required Command Line Arguments:
+## Required:
 * project_directory
 
 `python [kango-framework-directory/kango.py] build [project_directory]`
 
-### Optional Command Line Arguments:
+## Optional:
 * --output-directory
 
 `python [kango-framework-directory/kango.py] build [project_directory] --output-directory [New Output Folder]`
